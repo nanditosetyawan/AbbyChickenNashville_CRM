@@ -40,7 +40,7 @@
 
 ---
 
-## Ringkasan Proyek <a href="https://htmlpreview.github.io/?https://github.com/nanditosetyawan/AbbyChickenNashville_CRM/blob/main/docs/player.html" title="Play video"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/badges/info-play-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/img/badges/info-play-light.svg" /><img align="right" src="assets/img/badges/info-play-dark.svg" alt="Play video" title="Play video" width="24" height="24" /></picture></a>
+## <img src="assets/img/badges/spacer.png" width="1" height="73" align="absmiddle" alt="" />Ringkasan Proyek <a href="https://htmlpreview.github.io/?https://github.com/nanditosetyawan/AbbyChickenNashville_CRM/blob/main/docs/player.html" title="Play video"><img align="right" src="assets/img/badges/play-video.png" alt="Play video" title="Play video" width="56" height="56" /></a>
 
 **AbbyChicken Nashville CRM** menyatukan pencatatan pelanggan, antrian pesanan online, validasi ulasan Google Maps, tiket keluhan, dan kontrol stok harian ke dalam satu aplikasi web tanpa dependensi build eksternal.
 
