@@ -40,7 +40,7 @@
 
 ---
 
-## <img src="assets/img/badges/spacer.png" width="1" height="73" align="absmiddle" alt="" />About the Project <a href="https://htmlpreview.github.io/?https://github.com/nanditosetyawan/AbbyChickenNashville_CRM/blob/main/docs/player.html" title="Play video"><img align="right" src="assets/img/badges/play-video.png" alt="Play video" title="Play video" width="56" height="56" /></a>
+## <img src="assets/img/badges/spacer-tall.png" width="2" height="73" align="absmiddle" alt="" />About the Project <a href="https://htmlpreview.github.io/?https://github.com/nanditosetyawan/AbbyChickenNashville_CRM/blob/main/docs/player.html" title="Play video"><img align="right" src="assets/img/badges/play-video.png" alt="Play video" title="Play video" width="56" height="56" /></a>
 
 **AbbyChicken Nashville CRM** brings customer membership tracking, online order queues, Google Maps review verification, complaint ticketing, and daily stock control into a single web application with zero build tooling required.
 
