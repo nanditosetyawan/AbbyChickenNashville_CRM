@@ -30,8 +30,7 @@
   <a href="#database-configuration">Database Config</a> &middot;
   <a href="#tech-stack">Tech Stack</a> &middot;
   <a href="#features-and-roles">Features &amp; Roles</a> &middot;
-  <a href="#demo-accounts">Demo Accounts</a> &middot;
-  <a href="#troubleshooting">Troubleshooting</a><br />
+  <a href="#demo-accounts">Demo Accounts</a><br />
   <a href="#our-team">Our Team</a>
 </p>
 
@@ -274,20 +273,6 @@ CRM/
 | `api/notifikasi_member.php` | `POST` | Member / User | Marks one or all member promo notifications as read |
 
 </details>
-
-<br />
-
----
-
-## Troubleshooting
-
-| Error / Symptom | Common Cause | Fix |
-| :--- | :--- | :--- |
-| **Database connection error: `Unknown database 'abbychicken_crm'`** | The database was not created before importing the SQL file | Create `abbychicken_crm` in phpMyAdmin, then import `abbychicken_crm.sql` again |
-| **Database connection error: `Access denied for user 'root'`** | Local MySQL uses a password or a different user | Update `DB_USER` and `DB_PASS` inside the `$is_local` block in `config/database.php` |
-| **Attempts to connect to `*.infinityfree.com` locally** | Local Apache runs on a non-80 port (such as `localhost:8080`), making `$is_local` evaluate to `false` | Add your host and port (e.g., `'localhost:8080'`) to the `$is_local` array on line 11 of `config/database.php` |
-| **MySQL `Connection refused` on `127.0.0.1`** | MySQL is stopped in XAMPP or bound to a custom port (such as `3307`) | Start MySQL in XAMPP Control Panel; if using a custom port, update `DB_HOST` in `config/database.php` |
-| **Camera does not open when submitting a complaint on mobile** | Browsers block `getUserMedia` over plain HTTP except on `localhost` | Test on `http://localhost/...`, serve over HTTPS online, or select the **Gallery** upload option |
 
 <br />
 

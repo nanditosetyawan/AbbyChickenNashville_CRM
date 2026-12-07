@@ -30,8 +30,7 @@
   <a href="#数据库连接配置">数据库配置</a> &middot;
   <a href="#技术栈">技术栈</a> &middot;
   <a href="#功能与角色权限">功能与角色</a> &middot;
-  <a href="#测试账号">测试账号</a> &middot;
-  <a href="#常见问题排查">故障排查</a><br />
+  <a href="#测试账号">测试账号</a><br />
   <a href="#team">团队成员</a>
 </p>
 
@@ -274,20 +273,6 @@ CRM/
 | `api/notifikasi_member.php` | `POST` | Member / User | 将单条或全部会员促销通知标记为已读 |
 
 </details>
-
-<br />
-
----
-
-## 常见问题排查
-
-| 报错或现象 | 常见原因 | 解决方法 |
-| :--- | :--- | :--- |
-| **数据库连接失败：`Unknown database 'abbychicken_crm'`** | 导入 SQL 前尚未创建数据库 | 先在 phpMyAdmin 中新建 `abbychicken_crm`，再重新导入 `abbychicken_crm.sql` |
-| **数据库连接失败：`Access denied for user 'root'`** | 本地 MySQL 设置了密码或使用其他账号 | 在 `config/database.php` 的 `$is_local` 分支中修改 `DB_USER` 和 `DB_PASS` |
-| **本地访问时尝试连接 `*.infinityfree.com`** | 本地 Apache 使用了非 80 端口（如 `localhost:8080`），导致 `$is_local` 判断为 `false` | 在 `config/database.php` 第 11 行的 `$is_local` 数组中添加 `'localhost:8080'` |
-| **连接 `127.0.0.1` 出现 `Connection refused`** | XAMPP 中的 MySQL 未启动，或运行在非 `3306` 端口（如 `3307`） | 在 XAMPP Control Panel 启动 MySQL；若更改了端口，请同步更新 `config/database.php` 中的 `DB_HOST` |
-| **手机访问时投诉页无法打开摄像头** | 浏览器仅允许 `localhost` 或 HTTPS 域名调用 `getUserMedia` | 本地调试请使用 `http://localhost/...`，线上请启用 HTTPS，或直接使用**相册选择**上传 |
 
 <br />
 

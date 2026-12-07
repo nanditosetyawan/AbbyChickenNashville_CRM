@@ -30,8 +30,7 @@
   <a href="#penyesuaian-database">Penyesuaian Database</a> &middot;
   <a href="#tech-stack">Tech Stack</a> &middot;
   <a href="#fitur-dan-hak-akses">Fitur &amp; Role</a> &middot;
-  <a href="#akun-demo">Akun Demo</a> &middot;
-  <a href="#troubleshooting">Troubleshooting</a><br />
+  <a href="#akun-demo">Akun Demo</a><br />
   <a href="#anggota-kami">Anggota Kami</a>
 </p>
 
@@ -274,20 +273,6 @@ CRM/
 | `api/notifikasi_member.php` | `POST` | Member / User | Menandai satu atau seluruh notifikasi promo sebagai sudah dibaca |
 
 </details>
-
-<br />
-
----
-
-## Troubleshooting
-
-| Pesan Error / Gejala | Penyebab Umum | Solusi |
-| :--- | :--- | :--- |
-| **Gagal Terhubung ke Database MySQL: `Unknown database 'abbychicken_crm'`** | Database belum dibuat sebelum import SQL | Buat database `abbychicken_crm` di phpMyAdmin, lalu import ulang `abbychicken_crm.sql` |
-| **Gagal Terhubung ke Database MySQL: `Access denied for user 'root'`** | MySQL lokal memakai password atau user berbeda | Sesuaikan `DB_USER` dan `DB_PASS` pada blok `$is_local` di `config/database.php` |
-| **Gagal terhubung ke `*.infinityfree.com` saat dibuka di lokal** | Apache lokal berjalan di port selain 80 (mis. `localhost:8080`) sehingga `$is_local` bernilai `false` | Tambahkan host beserta port (mis. `'localhost:8080'`) ke array `$is_local` di baris 11 `config/database.php` |
-| **MySQL error `Connection refused` pada `127.0.0.1`** | Layanan MySQL di XAMPP belum dijalankan atau berjalan di port selain `3306` | Nyalakan MySQL di XAMPP Control Panel; jika port diubah (mis. `3307`), perbarui `DB_HOST` di `config/database.php` |
-| **Kamera tidak muncul saat lapor keluhan di HP / perangkat lain** | Browser memblokir akses `getUserMedia` pada alamat HTTP selain `localhost` | Gunakan `http://localhost/...` saat uji lokal, pakai HTTPS saat online, atau pilih opsi **Galeri** |
 
 <br />
 
