@@ -876,6 +876,51 @@
         var remoteUrl = 'https://raw.githubusercontent.com/nanditosetyawan/AbbyChickenNashville_CRM/main/docs/abbychicken-showcase.mp4';
         vid.src = remoteUrl;
         vid.load();
+
+        // Cache permanen (Cache Storage): setelah terunduh sekali, refresh berikutnya
+        // memutar dari cache browser tanpa internet. Otomatis diperbarui jika video diganti (ETag/ukuran berubah).
+        if (window.caches && window.fetch && window.URL) {
+          (function () {
+            var CACHE_NAME = 'abbychicken-video-v1';
+            var sigKey = 'abbychicken-video-sig';
+            function sigOf(res) {
+              return (res.headers.get('etag') || '') + '|' + (res.headers.get('content-length') || '');
+            }
+            caches.open(CACHE_NAME).then(function (cache) {
+              return cache.match(remoteUrl).then(function (hit) {
+                if (hit) {
+                  hit.blob().then(function (blob) {
+                    var t = vid.currentTime || 0;
+                    vid.src = URL.createObjectURL(blob);
+                    vid.load();
+                    if (t > 0) vid.currentTime = t;
+                  });
+                  // Cek versi terbaru di latar belakang (hanya saat online)
+                  if (navigator.onLine) {
+                    fetch(remoteUrl, { method: 'HEAD', cache: 'no-cache' }).then(function (head) {
+                      var old = null;
+                      try { old = localStorage.getItem(sigKey); } catch (_) {}
+                      if (old && sigOf(head) !== old) {
+                        cache.delete(remoteUrl);
+                        try { localStorage.removeItem(sigKey); } catch (_) {}
+                      }
+                    }).catch(function () {});
+                  }
+                } else {
+                  // Belum ada cache: setelah video siap diputar, unduh sekali ke cache di latar belakang
+                  var store = function () {
+                    fetch(remoteUrl, { cache: 'force-cache' }).then(function (res) {
+                      if (!res.ok) return;
+                      try { localStorage.setItem(sigKey, sigOf(res)); } catch (_) {}
+                      return cache.put(remoteUrl, res);
+                    }).catch(function () {});
+                  };
+                  vid.addEventListener('canplaythrough', store, { once: true });
+                }
+              });
+            }).catch(function () {});
+          })();
+        }
       }
 
       var hasStarted = false;
