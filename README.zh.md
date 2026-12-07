@@ -40,7 +40,7 @@
 
 ---
 
-## 项目简介
+## 项目简介 <a href="https://htmlpreview.github.io/?https://github.com/nanditosetyawan/AbbyChickenNashville_CRM/blob/main/docs/player.html" title="Play video"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/badges/info-play-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/img/badges/info-play-light.svg" /><img align="right" src="assets/img/badges/info-play-dark.svg" alt="Play video" title="Play video" width="24" height="24" /></picture></a>
 
 **AbbyChicken Nashville CRM** 将会员管理、在线点餐排队、Google Maps 评价核销、客户投诉工单以及每日库存控制整合到一套无需前端构建工具的 Web 应用中。
 
