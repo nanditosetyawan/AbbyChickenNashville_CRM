@@ -10,7 +10,7 @@
 
 <br />
 
-<h1>ABBY CHICKEN NASHVILLE<br>CUSTOMER RELATIONSHIP</h1>
+<h1>ABBY CHICKEN NASHVILLE<br><small>CUSTOMER RELATIONSHIP</small></h1>
 
 <p>
   <a href="README.md" title="Bahasa Indonesia (Aktif)"><img src="assets/img/badges/lang-id-active.svg" alt="Indonesia (Aktif)" width="124" height="36" /></a>

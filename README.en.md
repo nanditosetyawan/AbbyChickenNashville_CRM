@@ -10,7 +10,7 @@
 
 <br />
 
-<h1>ABBY CHICKEN NASHVILLE<br>CUSTOMER RELATIONSHIP</h1>
+<h1>ABBY CHICKEN NASHVILLE<br><small>CUSTOMER RELATIONSHIP</small></h1>
 
 <p>
   <a href="README.md" title="Ganti ke Bahasa Indonesia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/badges/lang-id-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/img/badges/lang-id-light.svg" /><img src="assets/img/badges/lang-id-light.svg" alt="Indonesia" width="124" height="36" /></picture></a>
